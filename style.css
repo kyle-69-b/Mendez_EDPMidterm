@@ -1,0 +1,212 @@
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'San Francisco', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif; /* Apple-like font */
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f4f7; /* Light off-white background */
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 1100;
+    color: #333;
+    background: transparent;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.hamburger:hover {
+    color: #0077cc;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    left: -250px;
+    top: 0;
+    width: 250px;
+    height: 100%;
+    background: #fff;
+    color: #333;
+    padding-top: 60px;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.1);
+    transition: left 0.4s ease;
+    z-index: 1000;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar a {
+    display: block;
+    color: #333;
+    padding: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #f0f0f0;
+    color: #0077cc;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('https://picsum.photos/1600/900?blur=2') center/cover fixed;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px 50px;
+    border-radius: 30px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SECTION STYLE */
+section {
+    min-height: 100vh;
+    padding: 80px 40px;
+    transition: opacity 0.6s ease-in-out;
+    opacity: 0;
+}
+
+section.active {
+    opacity: 1;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* PROJECT CARDS */
+.projects .card {
+    background: #fff;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.projects .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.projects .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.projects .card h3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #333;
+    margin-top: 15px;
+}
+
+.projects .card p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+/* VIDEO */
+video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+/* DARK MODE */
+.dark {
+    background: #111;
+    color: white;
+}
+
+/* DARK/LIGHT MODE BUTTON */
+.dark-light-mode-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: transparent;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.dark-light-mode-btn img {
+    width: 30px;
+    height: 30px;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0077cc;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #005fa3;
+}

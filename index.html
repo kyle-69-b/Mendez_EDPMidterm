@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event-Driven Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hamburger">&#9776;</div>
+
+<div class="sidebar" id="sidebar">
+    <a href="#hero">Hero</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#video">Video</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<section id="hero" class="hero">
+    <h1>My Portfolio</h1>
+</section>
+
+<section id="about" class="reveal">
+    <h2>About</h2>
+    <p>This website demonstrates event-driven programming concepts.</p>
+</section>
+
+<section id="projects" class="projects reveal">
+    <h2>Projects</h2>
+    <div class="card">Project 1</div>
+    <div class="card">Project 2</div>
+    <div class="card">Project 3</div>
+</section>
+
+<section id="video" class="reveal">
+    <h2>Featured Video</h2>
+    <video id="featuredVideo" muted controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section id="skills" class="reveal">
+    <h2>Skills</h2>
+    <p>HTML, CSS, JavaScript</p>
+</section>
+
+<section id="contact" class="reveal">
+    <h2>Contact</h2>
+    <p>Email: kylemendez@email.com</p>
+    <button id="themeToggle">Toggle Light/Dark</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
